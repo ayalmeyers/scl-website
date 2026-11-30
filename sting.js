@@ -1,7 +1,7 @@
 /* Logo sting (variant D). Plays once per session on the homepage, can be
    skipped with a click or any key, and is not created at all under
    prefers-reduced-motion. The page underneath is fully rendered and the
-   overlay is gone by 1.5s, so it never holds back content. */
+   overlay is gone by 3.4s, so it never holds back content. */
 (function () {
   try {
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -28,10 +28,10 @@
     clearTimeout(t1);
     document.removeEventListener('keydown', skip, true);
     el.classList.add('is-out');
-    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 450);
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 650);
   }
   function skip() { finish(); }
   el.addEventListener('click', skip);
   document.addEventListener('keydown', skip, true);
-  t1 = setTimeout(finish, 1100);   // dissolve starts; fully clear at about 1.5s
+  t1 = setTimeout(finish, 2700);   // dissolve starts; fully clear at about 3.4s
 })();
