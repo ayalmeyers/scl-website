@@ -1,5 +1,5 @@
 /* Logo sting (variant D): a short reveal of the SCL mark, full name and tagline on a
-   navy field, then a dissolve into the page. Whole sequence is 1.5s.
+   navy field, then a dissolve into the page. Whole sequence is 3.4s.
    Markup is created by sting.js; nothing here applies without it. */
 .sting {
   position: fixed;
@@ -13,7 +13,7 @@
   background: var(--paper, #0f2440);
   cursor: pointer;
   opacity: 1;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.6s ease;
 }
 .sting.is-out { opacity: 0; pointer-events: none; }
 
@@ -22,7 +22,7 @@
   height: auto;
   opacity: 0;
   clip-path: inset(0 100% 0 0);
-  animation: sting-draw 1s cubic-bezier(0.65, 0, 0.35, 1) 0.05s forwards;
+  animation: sting-draw 1.6s cubic-bezier(0.65, 0, 0.35, 1) 0.1s forwards;
 }
 .sting__name, .sting__tag {
   margin: 0;
@@ -31,7 +31,7 @@
   text-align: center;
   opacity: 0;
   transform: translateY(6px);
-  animation: sting-word 0.55s ease-out 0.55s forwards;
+  animation: sting-word 0.8s ease-out 1s forwards;
 }
 .sting__name {
   font-size: clamp(1.15rem, 3.6vw, 1.6rem);
@@ -43,7 +43,7 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.72);
-  animation-delay: 0.7s;
+  animation-delay: 1.3s;
 }
 @keyframes sting-draw {
   0%   { opacity: 0; clip-path: inset(0 100% 0 0); }
