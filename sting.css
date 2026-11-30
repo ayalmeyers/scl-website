@@ -1,58 +1,17 @@
-/* Logo sting (variant D): a short reveal of the SCL mark, full name and tagline on a
-   navy field, then a dissolve into the page. Whole sequence is 3.4s.
-   Markup is created by sting.js; nothing here applies without it. */
+/* Logo sting D: white ground, the SCL mark draws itself, three verbs fill its bars,
+   then the name rises in. About 6.8s, skippable. Markup is created by sting.js;
+   nothing here applies without it. */
 .sting {
   position: fixed;
   inset: 0;
   z-index: 10000;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(14px, 3vh, 24px);
-  background: var(--paper, #0f2440);
+  background: #ffffff;
   cursor: pointer;
   opacity: 1;
-  transition: opacity 0.6s ease;
+  transition: opacity 0.5s ease;
 }
+.sting svg { display: block; width: 100%; height: 100%; }
 .sting.is-out { opacity: 0; pointer-events: none; }
-
-.sting__mark {
-  width: min(32vw, 150px);
-  height: auto;
-  opacity: 0;
-  clip-path: inset(0 100% 0 0);
-  animation: sting-draw 1.6s cubic-bezier(0.65, 0, 0.35, 1) 0.1s forwards;
-}
-.sting__name, .sting__tag {
-  margin: 0;
-  font-family: var(--din, "D-DIN", "DIN Alternate", Arial, sans-serif);
-  color: #fff;
-  text-align: center;
-  opacity: 0;
-  transform: translateY(6px);
-  animation: sting-word 0.8s ease-out 1s forwards;
-}
-.sting__name {
-  font-size: clamp(1.15rem, 3.6vw, 1.6rem);
-  font-weight: 400;
-  letter-spacing: 0.01em;
-}
-.sting__tag {
-  font-size: clamp(0.72rem, 2.2vw, 0.9rem);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.72);
-  animation-delay: 1.3s;
-}
-@keyframes sting-draw {
-  0%   { opacity: 0; clip-path: inset(0 100% 0 0); }
-  25%  { opacity: 1; }
-  100% { opacity: 1; clip-path: inset(0 0 0 0); }
-}
-@keyframes sting-word {
-  to { opacity: 1; transform: none; }
-}
 @media (prefers-reduced-motion: reduce) {
   .sting { display: none; }
 }
