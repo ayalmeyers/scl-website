@@ -18,7 +18,7 @@
   el.setAttribute('aria-hidden', 'true');
   el.innerHTML = '<img class="sting__mark" src="logo-mark.png" alt="" width="540" height="467">' +
                  '<div class="sting__name">Strategic Communication Lab</div>' +
-                 '<div class="sting__tag">Coaches \u00b7 Counsel \u00b7 Consultants</div>';
+                 '<div class="sting__tag">Coach \u00b7 Consult \u00b7 Counsel</div>';
   document.documentElement.appendChild(el);
 
   var done = false, t1;
