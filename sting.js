@@ -1,7 +1,7 @@
 /* Logo sting D: the mark draws itself in the blue-to-teal-to-lime line, the words
    "Coach." "Consult." "Counsel." arrive one at a time and each fills its bar of the
    mark, the inner cube completes it, a light sweep crosses it, and the name rises
-   into the last word's place. White ground, EB Garamond and Inter. Plays once per
+   into the last word's place. Navy ground (the site's --paper), EB Garamond and Inter. Plays once per
    session on the homepage, can be skipped with a click or any key, and is not
    created at all under prefers-reduced-motion. The page underneath is fully
    rendered while it plays. Ported from the standalone sting D piece: every frame is
@@ -86,7 +86,7 @@
     var pt = function (p, u) { return [p[0] * u, p[1] * u * R3]; };
     var poly = function (pts, u) { return pts.map(function (p) { return pt(p, u).join(','); }).join(' '); };
 
-    var C = { navy: '#0f2440', brand: '#1D4289', teal: '#00B0B9', lime: '#C4D600' };
+    var C = { navy: '#0f2440', brand: '#3D74D6', teal: '#00B0B9', lime: '#C4D600' };
     var u = portrait ? 52 : 46;
 
     var defs = el('defs');
@@ -130,7 +130,7 @@
     var WORDS = [['Coach.', 'A', 1.35], ['Consult.', 'B', 2.15], ['Counsel.', 'C', 2.95]];
     var wsize = portrait ? 112 : 124;
     var words = WORDS.map(function (w) {
-      var e = el('text', { fill: C.navy, 'font-family': '"EB Garamond", Georgia, serif', 'font-weight': 500, 'font-size': wsize, 'letter-spacing': '-1' }, wg);
+      var e = el('text', { fill: '#ffffff', 'font-family': '"EB Garamond", Georgia, serif', 'font-weight': 500, 'font-size': wsize, 'letter-spacing': '-1' }, wg);
       e.textContent = w[0];
       return e;
     });
@@ -139,7 +139,7 @@
     var lclip = el('clipPath', { id: 'sting-lockclip' }, defs);
     var lclipR = el('rect', {}, lclip);
     var lg2 = el('g', { 'clip-path': 'url(#sting-lockclip)' });
-    var nm = el('text', { fill: C.navy, 'font-family': '"EB Garamond", Georgia, serif', 'font-weight': 500, 'font-size': portrait ? 92 : 88, 'letter-spacing': '-0.5' }, lg2);
+    var nm = el('text', { fill: '#ffffff', 'font-family': '"EB Garamond", Georgia, serif', 'font-weight': 500, 'font-size': portrait ? 92 : 88, 'letter-spacing': '-0.5' }, lg2);
     if (portrait) {
       nm.setAttribute('text-anchor', 'middle');
       var a = el('tspan', { x: W / 2 }, nm); a.textContent = 'Strategic';
@@ -148,7 +148,7 @@
       nm.textContent = 'Strategic Communication Lab';
     }
     var tagG = el('g');
-    var tag = el('text', { fill: '#33465e', 'font-family': 'Inter, Arial, sans-serif', 'font-weight': 500, 'font-size': portrait ? 24 : 21, 'letter-spacing': portrait ? '3' : '3.6' }, tagG);
+    var tag = el('text', { fill: '#c9d8f2', 'font-family': 'Inter, Arial, sans-serif', 'font-weight': 500, 'font-size': portrait ? 24 : 21, 'letter-spacing': portrait ? '3' : '3.6' }, tagG);
     tag.textContent = 'ALIGNING COMMUNICATION WITH INTENDED RESULTS';
     var rule = el('rect', { fill: C.teal, height: 3, width: 0 }, tagG);
 
