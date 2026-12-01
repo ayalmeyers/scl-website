@@ -2956,3 +2956,11 @@ html.site-gated body > :not(.site-gate) { visibility: hidden !important; }
 .page-hero--blue::before { display: none; }
 .page-hero--blue h1 { color: var(--paper-ink); }
 .page-hero--blue .lede { color: var(--paper-dim); }
+
+
+/* Coach / Counsel / Consult cards: the heading is the link and the whole card is the click target. */
+.flow-box, .pillar { position: relative; }
+.flow-box h3 a, .pillar h3 a { color: inherit; text-decoration: none; }
+.flow-box h3 a::after, .pillar h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.flow-box h3 a:hover, .pillar h3 a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.flow-box h3 a:focus-visible, .pillar h3 a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

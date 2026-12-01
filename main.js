@@ -488,7 +488,7 @@ function initFlowScroll() {
       var maxTranslate = Math.max(it.track.scrollWidth - window.innerWidth, 0);
       it.track.style.transform = "translateX(" + (-progress * maxTranslate) + "px)";
 
-      // The Coaches/Counsel/Consultants cards fade a little less than
+      // The Coach/Counsel/Consult cards fade a little less than
       // other flow-scroll cards (e.g. the video carousel) as they leave
       // center, so off-center cards stay more visible.
       var opacityFalloff = it.section.id === "who-we-are" ? 0.4 : 0.55;
