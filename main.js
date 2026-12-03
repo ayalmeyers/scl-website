@@ -25,7 +25,6 @@ function renderTeam() {
           '<a class="team-teaser-card" href="who-we-are.html#dlg-' + p.id + '">' +
             '<div class="team-teaser-photo"><img src="' + p.photo + '" alt="" width="' + p.photoWidth + '" height="' + p.photoHeight + '" loading="lazy" /></div>' +
             '<span class="team-teaser-name">' + p.name + "</span>" +
-            '<span class="team-teaser-role">' + p.role + "</span>" +
           "</a>"
         );
       })
@@ -41,7 +40,6 @@ function renderTeam() {
             '<button type="button" class="roster-card" data-roster-card="dlg-' + p.id + '">' +
               '<span class="roster-card-photo"><img src="' + p.photo + '" alt="" width="' + p.photoWidth + '" height="' + p.photoHeight + '" loading="lazy" /></span>' +
               '<span class="roster-card-name">' + p.name + "</span>" +
-              '<span class="roster-card-role">' + p.role + "</span>" +
             "</button>" +
           "</li>"
         );
@@ -60,7 +58,6 @@ function renderTeam() {
             '<img src="' + p.photo + '" alt="" class="roster-dialog-photo" width="' + p.photoWidth + '" height="' + p.photoHeight + '" />' +
             '<div class="roster-dialog-body">' +
               '<h3 class="roster-dialog-name" id="dlg-name-' + p.id + '">' + p.name + "</h3>" +
-              '<span class="roster-dialog-role">' + p.role + "</span>" +
               p.bio.map(function (para) { return "<p>" + para + "</p>"; }).join("") +
             "</div>" +
           "</dialog>"
@@ -488,7 +485,7 @@ function initFlowScroll() {
       var maxTranslate = Math.max(it.track.scrollWidth - window.innerWidth, 0);
       it.track.style.transform = "translateX(" + (-progress * maxTranslate) + "px)";
 
-      // The Coaches/Counsel/Consultants cards fade a little less than
+      // The Coach/Counsel/Consult cards fade a little less than
       // other flow-scroll cards (e.g. the video carousel) as they leave
       // center, so off-center cards stay more visible.
       var opacityFalloff = it.section.id === "who-we-are" ? 0.4 : 0.55;

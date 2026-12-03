@@ -9,7 +9,7 @@ what still needs a person to do.
 
 ## 1. Can the hub be embedded in the site?
 
-No, not today. The hub is a Claude artifact, and claude.ai refuses to be framed
+No, not today. The hub is a hosted artifact, and claude.ai refuses to be framed
 by any other website. Checked on 2026-11-15 with `curl -sI`:
 
 | URL | `Content-Security-Policy: frame-ancestors` |
@@ -27,7 +27,7 @@ Claude's help center describes a "Get embed code" option with an "Allowed
 domains" list for *published* artifacts on Free, Pro and Max plans. It does not
 say this works for artifacts that use connectors, storage or a shared database,
 and Team/Enterprise artifacts cannot be published publicly at all. Even if an
-embed were allowed, the hub needs each viewer's Claude sign-in to reach
+embed were allowed, the hub needs each viewer's own sign-in to reach
 SharePoint and Notion, and browsers increasingly block sign-in cookies inside
 third-party frames. Treat embedding as unavailable until Anthropic documents it
 for this kind of artifact.
@@ -38,7 +38,7 @@ height inside the site frame, under the quick links.
 
 ## 2. Could the hub run directly on GitHub Pages?
 
-Not without rebuilding it. Everything the hub knows comes through the Claude
+Not without rebuilding it. Everything the hub knows comes through the hub platform
 artifact runtime:
 
 - `claude.use("mcp")`: the viewer's own SharePoint (rev sheet) and Notion (Ops
@@ -58,7 +58,7 @@ keep in sync, which is the opposite of what was asked.
 
 ## 3. Decision
 
-Keep **one hub**: the Claude artifact. The site gets a password-protected team
+Keep **one hub**: the hosted artifact. The site gets a password-protected team
 page that is the front door to it, styled like the rest of the site. Because the
 team page only links to the live artifact, any change to the hub shows up for
 everyone the moment it is published. There is nothing to sync.
@@ -92,14 +92,14 @@ Limits of lock 1:
   link back. That is why lock 2 matters.
 
 **Lock 2: the hub itself (claude.ai).** This is the real data protection. The
-hub reads SharePoint and Notion with each viewer's own Claude sign-in and
+hub reads SharePoint and Notion with each viewer's own sign-in and
 connectors, so nobody sees more than their own accounts allow. The artifact's
 sharing setting decides who can open it at all.
 
 **Action for Ayal:** the artifact's sharing is currently *public* (anyone
-signed in to Claude who has the link). Switch it to **your organization only**
+signed in who has the link). Switch it to **your organization only**
 in the artifact's Share menu on claude.ai. After that, the link is useless to
-anyone outside SCL's Claude organization, even if it leaks.
+anyone outside SCL's organization, even if it leaks.
 
 ## 5. Maintaining the team page
 
@@ -187,8 +187,8 @@ original (checked by image diff). Fonts load from Google Fonts, which the hub
 already uses.
 
 Prototype and screenshots (not published; the coordinator publishes the
-artifact): `/home/claude/cb-site/index.html`, theme alone in
-`/home/claude/cb-site/site-theme.css`, screenshots in `/home/claude/cb-site/shots/`
+artifact): `cb-site/index.html`, theme alone in
+`cb-site/site-theme.css`, screenshots in `cb-site/shots/`
 (`before-*`, `after-*`, `afterhub-*` at 1440 and 390 for Today, Engagements board
 and Billing queue).
 
