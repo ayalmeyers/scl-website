@@ -111,7 +111,8 @@
     var hub = safeUrl(content.hubUrl);
     var hubLink = document.getElementById("team-hub-link");
     if (hub) hubLink.href = hub;
-    document.getElementById("team-hub-note").textContent = content.note || "";
+    // The hub note is fixed page copy (team.html). The payload's "note" field
+    // is ignored so the page never names the platform the hub runs on.
 
     var list = document.getElementById("team-links");
     list.textContent = "";
@@ -132,7 +133,7 @@
       list.appendChild(li);
     });
 
-    // Embedding: claude.ai does not allow other sites to frame artifacts
+    // Embedding: the hub's host does not allow other sites to frame it
     // today (see docs/TEAM-ACCESS.md). If that changes, put the embed URL
     // in the payload's "embedUrl" and the hub shows here, full height.
     var embedWrap = document.getElementById("team-embed");
