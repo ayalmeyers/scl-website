@@ -1342,6 +1342,7 @@ a.pillar.pillar-link:focus-visible .more .arrow { transform: translateX(5px); }
   will-change: transform;
 }
 .flow-box {
+  position: relative;
   width: min(560px, 82vw);
   flex: none;
   background: var(--surface);
@@ -1398,6 +1399,13 @@ a.pillar.pillar-link:focus-visible .more .arrow { transform: translateX(5px); }
   display: block;
   margin-bottom: 0.9rem;
 }
+/* Each Coach / Counsel / Consult card links straight to its service page;
+   the heading link's ::after covers the whole card so the card is the target. */
+.flow-box-link { color: inherit; text-decoration: none; }
+.flow-box-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.flow-box:hover .flow-box-link,
+.flow-box-link:focus-visible { color: var(--green); }
+.flow-box:has(.flow-box-link:focus-visible) { outline: 2px solid var(--green); outline-offset: 4px; }
 .flow-box h3 { font-family: var(--display); font-size: 1.4rem; font-weight: 500; margin-bottom: 0.7rem; letter-spacing: -0.01em; }
 .flow-box p { font-family: var(--mono); font-size: var(--fs-sm); line-height: 1.7; color: var(--ink-dim); }
 
@@ -2173,7 +2181,7 @@ mark, .hl-blue {
   font-size: clamp(1.4rem, 3vw, 1.8rem);
   letter-spacing: -0.01em;
   color: var(--ink);
-  margin: 0;
+  margin: 0 0 1.4rem;
 }
 .roster-dialog-role {
   display: block;

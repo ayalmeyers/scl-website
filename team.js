@@ -135,5 +135,33 @@ window.SCL_TEAM = [
     photo: "headshot-placeholder.jpg",
     photoWidth: 600,
     photoHeight: 750
+  },
+  {
+    id: "hunter",
+    name: "Hunter Torres",
+    role: "Consultant",
+    photo: "HunterTorres.jpg",
+    photoWidth: 1096,
+    photoHeight: 954,
+    bio: [
+      "Hunter Torres is a seasoned business consultant who works with organizations on high-value initiatives, including leadership and talent development, strategic planning, change management, customer acquisition and retention, investment pitches, and fundraising campaigns. With over 25 years in the field, Hunter has supported start-ups, small businesses, mid-size companies, premier multinational corporations, municipalities, non-profits, and community development entities (CDEs).",
+      "Senior executives choose Hunter because she quickly grasps their business issues and helps them adopt more compelling approaches to communicating with key constituents. She receives accolades for her ability to \u201cherd big cats without bruising them,\u201d driving the development of critical communications under highly fluid and pressured conditions to elicit and synthesize persuasive messaging.",
+      "Hunter\u2019s cross-industry experience allows her to offer relevant insight and practical frameworks for tackling complex challenges. She works well with leaders and managers of all levels, combining objective feedback with verbal, visual, and virtual communication best practices that help individuals and teams achieve their business goals."
+    ]
+  },
+  {
+    // TODO: real headshot (placeholder until supplied).
+    id: "toni",
+    name: "Toni Cortese",
+    role: "Consultant",
+    photo: "headshot-placeholder.jpg",
+    photoWidth: 600,
+    photoHeight: 750,
+    bio: [
+      "Toni Cortese is a seasoned senior leadership and communications consultant who is passionate about developing leaders and teams to achieve their professional goals. She guides leaders to greater success by increasing employee engagement, improving processes and culture, as well as impacting the bottom line.",
+      "Prior to becoming a coach, Toni led global technology teams during her 25-year tenure in investment banking. While at Barclays, Toni co-founded and led a highly successful employee engagement program that delivered a novel approach to driving tangible firm-wide cultural change. She also ran a training company whose clients included a number of Fortune 500 companies. These experiences provide her with a keen ability to provide practical solutions in navigating complex issues and interpersonal dynamics.",
+      "Toni is well regarded for her work in diversity and employee engagement. She received a number of awards including Woman of the Year Award and the honor of ringing the opening and closing bells at the NYSE and NASDAQ. Toni has also partnered with the YWCA for over 17 years and was inducted into the YWCA\u2019s Academy of Women Leaders for coaching, training, and mentoring battered women of all ages.",
+      "She also holds several certifications, including: Hogan Leadership Assessment, Certified Professional Co-Active Coach (CPCC), Professional Certified Coach (PCC) by the International Coach Federation (ICF), and The Leadership Circle. Toni resides in the NYC-metro area with her family."
+    ]
   }
 ];
