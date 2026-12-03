@@ -2959,8 +2959,3 @@ html.site-gated body > :not(.site-gate) { visibility: hidden !important; }
 }
 
 
-/* Who We Are hero: blue ground with light type (same navy as .section-light). */
-.page-hero--blue { background: var(--paper); color: var(--paper-ink); }
-.page-hero--blue::before { display: none; }
-.page-hero--blue h1 { color: var(--paper-ink); }
-.page-hero--blue .lede { color: var(--paper-dim); }
