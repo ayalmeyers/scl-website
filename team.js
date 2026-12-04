@@ -26,7 +26,7 @@ window.SCL_TEAM = [
     name: "Farhad Motiwalla",
     role: "Founder",
     photo: "farhad-motiwalla.jpg",
-    photoWidth: 600,
+    photoWidth: 480,
     photoHeight: 600,
     bio: [
       "Farhad Motiwalla is a senior leadership, communication, and strategy specialist. He works with business leaders on the skills and strategies required to drive results. He specializes in helping C-suite executives and company board members lead, grow, and manage their organizations through complexities and times of change. He also works with leaders to clearly think through intended and unintended consequences, and to develop their authentic brand while leading in complex times.",
@@ -71,9 +71,9 @@ window.SCL_TEAM = [
     core: true,
     name: "Ayal Meyers",
     role: "Title TBD",
-    photo: "headshot-placeholder.jpg",
-    photoWidth: 600,
-    photoHeight: 750
+    photo: "ayal-meyers.jpg",
+    photoWidth: 800,
+    photoHeight: 800
   },
   {
     id: "jeff",
@@ -132,9 +132,9 @@ window.SCL_TEAM = [
     id: "stephanie",
     name: "Stephanie Dua",
     role: "Title TBD",
-    photo: "headshot-placeholder.jpg",
-    photoWidth: 600,
-    photoHeight: 750
+    photo: "stephanie-dua.jpg",
+    photoWidth: 800,
+    photoHeight: 800
   },
   {
     id: "hunter",
