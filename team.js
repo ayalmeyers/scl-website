@@ -56,8 +56,8 @@ window.SCL_TEAM = [
     name: "Jennifer Tarsitano",
     role: "Senior Communications Consultant",
     photo: "jennifer-tarsitano.jpg",
-    photoWidth: 397,
-    photoHeight: 398,
+    photoWidth: 1024,
+    photoHeight: 1027,
     bio: [
       "Jennifer Tarsitano is a seasoned business advisor and senior communications consultant. She has extensive experience helping business leaders be more strategic and thoughtful in their approach, allowing them to communicate more effectively and deliver meaningful results in fast-paced, high-pressure environments.",
       "Jennifer thrives in fast-paced environments and is recognized by clients for her practical approach and her ability to quickly understand client objectives, anticipate challenges, and identify solutions that balance competing priorities. Her combination of business acumen, communications approach, and client-centric thinking enables leaders to respond effectively to evolving opportunities and challenges.",
