@@ -92,7 +92,7 @@ A second agent audited every page at 375/768/1024/1440 from an executive reviewe
 - **Verified.** `npm run qa` with `QA_CHROMIUM_PATH=/usr/bin/google-chrome`: every page × 3 viewports clean except the long-documented `index.html` desktop flow-scroll spotlight opacity (2 nodes). Separately, a DOM sweep at 375 and 1440 found no horizontal overflow, no text under 13px, no tap target under 44px on mobile, and no console errors.
 
 **Still needs people, not code:**
-- `jennifer-tarsitano.jpg` (397×398) and `MeganBroker.jpg` (380×475) are below 2× for their display size and look soft on retina. Request originals of at least 800×1000. Jim Zarvos's photo is still a candid event shot.
+- `MeganBroker.jpg` (380×475) is below 2× for its display size and looks soft on retina. Request an original of at least 800×1000. Jim Zarvos's photo is still a candid event shot.
 - Confirm every title other than Farhad's ("Communication Specialist", "Senior Communications Consultant", "Leadership Counsel", "Consultant").
 - The Executive Presence poster uses `leader-portrait.jpg`, whose background has a few cropped letters from the event slide (no logo). The Develop/Layer/Hire poster uses the 600px headshot, which is soft at 2×.
 
