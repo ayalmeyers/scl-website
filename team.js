@@ -124,7 +124,11 @@ window.SCL_TEAM = [
     photoWidth: 380,
     photoHeight: 475,
     bio: [
-      "Megan Broker is a consultant with SCL, working with leaders and teams on the communication and strategy challenges that come with high-stakes engagements."
+      "Megan Broker is a seasoned management consultant, executive coach, and organizational facilitator. She expands the potential for high performing individuals and teams by leveraging her experiences in leadership, executive development program design, and delivery expertise. Megan has a keen ability to actively listen, align to organizational goals, consider diverse perspectives, and establish a framework for sustainable outcomes. Her vision is to build the next generation of transformational, inclusive thought leaders.",
+      "Throughout Megan’s career, she has observed firsthand the hardships of conflicting leadership approaches, as well as the rewards of clarity and collaboration in strategic direction setting. As a former senior Director at an industry-leading global consulting firm, Megan has the practical skills, insights, and exposure to world-class leaders and industry leading businesses. This enables her to be highly valuable in guiding seasoned executives to navigate sensitive environments and issues, while delivering critical results.",
+      "After serving hundreds of individuals throughout the decades, Megan has learned the value of being assertive and compassionate in her approach to coaching, consulting, and facilitating. This versatility is the hallmark of her success, as she supports leaders and organizations in transforming their communications and culture to reach their next level of success.",
+      "Megan earned her bachelor's in psychology from Colorado College, and Leadership Coaching Certificate from Georgetown University. She also has multiple certificates in Leadership Development and Facilitation from the Center for Creative Leadership, and is certified in “Diversity, Equity & Inclusion in the Workplace” from the University of South Florida. She is a credentialed member of the International Coaching Federation (ICF), and is qualified to administer most industry assessments.",
+      "A fan of the outdoors and quick with a laugh, Megan lives with her husband and their pandemic puppy, Oki, in their empty nest in Colorado Springs."
     ]
   },
   {
