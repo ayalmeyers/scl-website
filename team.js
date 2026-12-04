@@ -150,16 +150,15 @@ window.SCL_TEAM = [
     ]
   },
   {
-    // TODO: real headshot (placeholder until supplied).
     id: "toni",
     name: "Toni Cortese",
     role: "Consultant",
-    photo: "headshot-placeholder.jpg",
-    photoWidth: 600,
-    photoHeight: 750,
+    photo: "ToniCortese.jpg",
+    photoWidth: 358,
+    photoHeight: 396,
     bio: [
       "Toni Cortese is a seasoned senior leadership and communications consultant who is passionate about developing leaders and teams to achieve their professional goals. She guides leaders to greater success by increasing employee engagement, improving processes and culture, as well as impacting the bottom line.",
-      "Prior to becoming a coach, Toni led global technology teams during her 25-year tenure in investment banking. While at Barclays, Toni co-founded and led a highly successful employee engagement program that delivered a novel approach to driving tangible firm-wide cultural change. She also ran a training company whose clients included a number of Fortune 500 companies. These experiences provide her with a keen ability to provide practical solutions in navigating complex issues and interpersonal dynamics.",
+      "Prior to becoming a coach, Toni led global technology teams during her 25-year tenure in investment banking. During this time, Toni co-founded and led a highly successful employee engagement program that delivered a novel approach to driving tangible firm-wide cultural change. She also ran a training company whose clients included a number of Fortune 500 companies. These experiences provide her with a keen ability to provide practical solutions in navigating complex issues and interpersonal dynamics.",
       "Toni is well regarded for her work in diversity and employee engagement. She received a number of awards including Woman of the Year Award and the honor of ringing the opening and closing bells at the NYSE and NASDAQ. Toni has also partnered with the YWCA for over 17 years and was inducted into the YWCA\u2019s Academy of Women Leaders for coaching, training, and mentoring battered women of all ages.",
       "She also holds several certifications, including: Hogan Leadership Assessment, Certified Professional Co-Active Coach (CPCC), Professional Certified Coach (PCC) by the International Coach Federation (ICF), and The Leadership Circle. Toni resides in the NYC-metro area with her family."
     ]
