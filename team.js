@@ -94,8 +94,8 @@ window.SCL_TEAM = [
     name: "Jim Zarvos",
     role: "Leadership Counsel",
     photo: "JimZarvos.jpg",
-    photoWidth: 576,
-    photoHeight: 864,
+    photoWidth: 444,
+    photoHeight: 419,
     bio: [
       "Jim Zarvos is a senior consultant specializing in executive coaching and shaping high performance teams. Jim has an extensive background in dramatically improving people's ability to lead effectively, communicate, coach, and produce unprecedented results.",
       "Jim has a keen ability to understand complex business issues, interpersonal dynamics, and underlying drivers in decision making — guiding leaders to be more impactful in their management of these issues and decisions. Jim uses a rigorous approach to help leaders challenge their own current thinking and biases to create exceptional results.",
