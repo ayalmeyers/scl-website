@@ -132,13 +132,19 @@ window.SCL_TEAM = [
     ]
   },
   {
-    // TODO: real headshot and title (placeholders until supplied).
     id: "stephanie",
     name: "Stephanie Dua",
-    role: "Title TBD",
+    role: "Consultant",
     photo: "stephanie-dua.jpg",
     photoWidth: 800,
-    photoHeight: 800
+    photoHeight: 800,
+    bio: [
+      "Stephanie advises CEOs, Boards, and executive clients on ways to get strong results and develop followership. She specializes in coaching business executives to lead, grow, and manage their companies through times of growth, uncertainty, and change. She advises on leadership development, CEO transitions, communications, team performance, and high-stakes decision making.",
+      "With over 25 years of professional experience, Stephanie has worked with leaders in companies ranging widely in size, market, and geography, including financial services, PE-owned companies, industrials, healthcare and life sciences, and technology companies. She has held executive roles as a leadership advisor, CEO, entrepreneur, and board member.",
+      "She co-founded and served as CEO, President &amp; COO of BEGiN, a leading global early learning brand, and was CEO of the NYC Fund for Public Schools (FPS) under Mike Bloomberg. At BEGiN, she grew revenues from $0 to over $75M, expanded the team to over 250 employees, acquired four companies, and secured $200M in capital. At FPS, she raised $175M for NYC education reforms and developed a playbook now emulated in cities like Los Angeles and Chicago. She was also a consultant at McKinsey &amp; Company in the financial services practice.",
+      "Stephanie is skilled in creating strong cultures, building high-performing teams, effective board governance, and delivering stakeholder value. Under her leadership, BEGiN was ranked among the Best Places to Work.",
+      "Stephanie was a Kennedy Fellow at the Harvard Kennedy School of Government where she earned an MPP. She holds a BS in geophysics from UCLA\u2019s Earth, Planetary, and Space Science. She is a featured speaker and writer, including guest speaker on Morning Joe, Yahoo Finance, Bloomberg International, and Aspen Ideas. She is featured in the New York Times, Forbes, Financial Times and honored in Crain\u2019s 40 under 40. She is a member of YPO and a trustee of several boards."
+    ]
   },
   {
     id: "hunter",
