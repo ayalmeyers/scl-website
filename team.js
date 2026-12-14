@@ -76,6 +76,34 @@ window.SCL_TEAM = [
     photoHeight: 800
   },
   {
+    id: "stephanie",
+    name: "Stephanie Dua",
+    role: "Consultant",
+    photo: "stephanie-dua.jpg",
+    photoWidth: 800,
+    photoHeight: 800,
+    bio: [
+      "Stephanie advises CEOs, Boards, and executive clients on ways to get strong results and develop followership. She specializes in coaching business executives to lead, grow, and manage their companies through times of growth, uncertainty, and change. She advises on leadership development, CEO transitions, communications, team performance, and high-stakes decision making.",
+      "With over 25 years of professional experience, Stephanie has worked with leaders in companies ranging widely in size, market, and geography, including financial services, PE-owned companies, industrials, healthcare and life sciences, and technology companies. She has held executive roles as a leadership advisor, CEO, entrepreneur, and board member.",
+      "She co-founded and served as CEO, President &amp; COO of BEGiN, a leading global early learning brand, and was CEO of the NYC Fund for Public Schools (FPS) under Mike Bloomberg. At BEGiN, she grew revenues from $0 to over $75M, expanded the team to over 250 employees, acquired four companies, and secured $200M in capital. At FPS, she raised $175M for NYC education reforms and developed a playbook now emulated in cities like Los Angeles and Chicago. She was also a consultant at McKinsey &amp; Company in the financial services practice.",
+      "Stephanie is skilled in creating strong cultures, building high-performing teams, effective board governance, and delivering stakeholder value. Under her leadership, BEGiN was ranked among the Best Places to Work.",
+      "Stephanie was a Kennedy Fellow at the Harvard Kennedy School of Government where she earned an MPP. She holds a BS in geophysics from UCLA\u2019s Earth, Planetary, and Space Science. She is a featured speaker and writer, including guest speaker on Morning Joe, Yahoo Finance, Bloomberg International, and Aspen Ideas. She is featured in the New York Times, Forbes, Financial Times and honored in Crain\u2019s 40 under 40. She is a member of YPO and a trustee of several boards."
+    ]
+  },
+  {
+    id: "hunter",
+    name: "Hunter Torres",
+    role: "Consultant",
+    photo: "HunterTorres.jpg",
+    photoWidth: 1096,
+    photoHeight: 954,
+    bio: [
+      "Hunter Torres is a business communication strategist, executive coach, and leadership development expert who has spent more than two decades helping senior leaders excel. She brings deep experience and rigor to helping corporate and nonprofit executives communicate with confidence, clarity, and influence; build a strong personal brand; lead transformational change; win more business; and develop emerging talent.",
+      "Hunter provides communication strategy and hands-on counsel for some of the highest-stakes situations leaders face: high-value pitches and road shows, major organizational addresses, complex change initiatives, critical negotiations, and career transitions. Her clients span financial services, professional services, biotech, fintech, healthcare, human services, and beyond.",
+      "Hunter attended Northwestern University\u2019s Master of Science in Communication program and studied nonprofit management through Northwestern\u2019s Kellogg School and The Allstate Foundation. She is a published author of creative nonfiction and a committed civic leader. Her past roles include service on the auxiliary board of Northwestern Memorial Hospital in Chicago and the board of the International Institute of St. Louis, and as co-chair of the Episcopal Diocese of Michigan\u2019s Commission on Ministry. She now leads a community partnership initiative for the Diocese and is a member of Leadership Oakland Class XXXVII. Hunter lives in Metro Detroit."
+    ]
+  },
+  {
     id: "jeff",
     name: "Jeff Penney",
     role: "Consultant",
@@ -94,8 +122,8 @@ window.SCL_TEAM = [
     name: "Jim Zarvos",
     role: "Leadership Counsel",
     photo: "JimZarvos.jpg",
-    photoWidth: 576,
-    photoHeight: 864,
+    photoWidth: 444,
+    photoHeight: 419,
     bio: [
       "Jim Zarvos is a senior consultant specializing in executive coaching and shaping high performance teams. Jim has an extensive background in dramatically improving people's ability to lead effectively, communicate, coach, and produce unprecedented results.",
       "Jim has a keen ability to understand complex business issues, interpersonal dynamics, and underlying drivers in decision making — guiding leaders to be more impactful in their management of these issues and decisions. Jim uses a rigorous approach to help leaders challenge their own current thinking and biases to create exceptional results.",
@@ -129,34 +157,6 @@ window.SCL_TEAM = [
       "After serving hundreds of individuals throughout the decades, Megan has learned the value of being assertive and compassionate in her approach to coaching, consulting, and facilitating. This versatility is the hallmark of her success, as she supports leaders and organizations in transforming their communications and culture to reach their next level of success.",
       "Megan earned her bachelor's in psychology from Colorado College, and Leadership Coaching Certificate from Georgetown University. She also has multiple certificates in Leadership Development and Facilitation from the Center for Creative Leadership, and is certified in “Diversity, Equity & Inclusion in the Workplace” from the University of South Florida. She is a credentialed member of the International Coaching Federation (ICF), and is qualified to administer most industry assessments.",
       "A fan of the outdoors and quick with a laugh, Megan lives with her husband and their pandemic puppy, Oki, in their empty nest in Colorado Springs."
-    ]
-  },
-  {
-    id: "stephanie",
-    name: "Stephanie Dua",
-    role: "Consultant",
-    photo: "stephanie-dua.jpg",
-    photoWidth: 800,
-    photoHeight: 800,
-    bio: [
-      "Stephanie advises CEOs, Boards, and executive clients on ways to get strong results and develop followership. She specializes in coaching business executives to lead, grow, and manage their companies through times of growth, uncertainty, and change. She advises on leadership development, CEO transitions, communications, team performance, and high-stakes decision making.",
-      "With over 25 years of professional experience, Stephanie has worked with leaders in companies ranging widely in size, market, and geography, including financial services, PE-owned companies, industrials, healthcare and life sciences, and technology companies. She has held executive roles as a leadership advisor, CEO, entrepreneur, and board member.",
-      "She co-founded and served as CEO, President &amp; COO of BEGiN, a leading global early learning brand, and was CEO of the NYC Fund for Public Schools (FPS) under Mike Bloomberg. At BEGiN, she grew revenues from $0 to over $75M, expanded the team to over 250 employees, acquired four companies, and secured $200M in capital. At FPS, she raised $175M for NYC education reforms and developed a playbook now emulated in cities like Los Angeles and Chicago. She was also a consultant at McKinsey &amp; Company in the financial services practice.",
-      "Stephanie is skilled in creating strong cultures, building high-performing teams, effective board governance, and delivering stakeholder value. Under her leadership, BEGiN was ranked among the Best Places to Work.",
-      "Stephanie was a Kennedy Fellow at the Harvard Kennedy School of Government where she earned an MPP. She holds a BS in geophysics from UCLA\u2019s Earth, Planetary, and Space Science. She is a featured speaker and writer, including guest speaker on Morning Joe, Yahoo Finance, Bloomberg International, and Aspen Ideas. She is featured in the New York Times, Forbes, Financial Times and honored in Crain\u2019s 40 under 40. She is a member of YPO and a trustee of several boards."
-    ]
-  },
-  {
-    id: "hunter",
-    name: "Hunter Torres",
-    role: "Consultant",
-    photo: "HunterTorres.jpg",
-    photoWidth: 1096,
-    photoHeight: 954,
-    bio: [
-      "Hunter Torres is a business communication strategist, executive coach, and leadership development expert who has spent more than two decades helping senior leaders excel. She brings deep experience and rigor to helping corporate and nonprofit executives communicate with confidence, clarity, and influence; build a strong personal brand; lead transformational change; win more business; and develop emerging talent.",
-      "Hunter provides communication strategy and hands-on counsel for some of the highest-stakes situations leaders face: high-value pitches and road shows, major organizational addresses, complex change initiatives, critical negotiations, and career transitions. Her clients span financial services, professional services, biotech, fintech, healthcare, human services, and beyond.",
-      "Hunter attended Northwestern University\u2019s Master of Science in Communication program and studied nonprofit management through Northwestern\u2019s Kellogg School and The Allstate Foundation. She is a published author of creative nonfiction and a committed civic leader. Her past roles include service on the auxiliary board of Northwestern Memorial Hospital in Chicago and the board of the International Institute of St. Louis, and as co-chair of the Episcopal Diocese of Michigan\u2019s Commission on Ministry. She now leads a community partnership initiative for the Diocese and is a member of Leadership Oakland Class XXXVII. Hunter lives in Metro Detroit."
     ]
   },
   {
