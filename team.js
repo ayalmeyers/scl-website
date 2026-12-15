@@ -91,16 +91,18 @@ window.SCL_TEAM = [
     ]
   },
   {
-    id: "hunter",
-    name: "Hunter Torres",
+    id: "megan",
+    name: "Megan Broker",
     role: "Consultant",
-    photo: "HunterTorres.jpg",
-    photoWidth: 1096,
-    photoHeight: 954,
+    photo: "MeganBroker.jpg",
+    photoWidth: 380,
+    photoHeight: 475,
     bio: [
-      "Hunter Torres is a business communication strategist, executive coach, and leadership development expert who has spent more than two decades helping senior leaders excel. She brings deep experience and rigor to helping corporate and nonprofit executives communicate with confidence, clarity, and influence; build a strong personal brand; lead transformational change; win more business; and develop emerging talent.",
-      "Hunter provides communication strategy and hands-on counsel for some of the highest-stakes situations leaders face: high-value pitches and road shows, major organizational addresses, complex change initiatives, critical negotiations, and career transitions. Her clients span financial services, professional services, biotech, fintech, healthcare, human services, and beyond.",
-      "Hunter attended Northwestern University\u2019s Master of Science in Communication program and studied nonprofit management through Northwestern\u2019s Kellogg School and The Allstate Foundation. She is a published author of creative nonfiction and a committed civic leader. Her past roles include service on the auxiliary board of Northwestern Memorial Hospital in Chicago and the board of the International Institute of St. Louis, and as co-chair of the Episcopal Diocese of Michigan\u2019s Commission on Ministry. She now leads a community partnership initiative for the Diocese and is a member of Leadership Oakland Class XXXVII. Hunter lives in Metro Detroit."
+      "Megan Broker is a seasoned management consultant, executive coach, and organizational facilitator. She expands the potential for high performing individuals and teams by leveraging her experiences in leadership, executive development program design, and delivery expertise. Megan has a keen ability to actively listen, align to organizational goals, consider diverse perspectives, and establish a framework for sustainable outcomes. Her vision is to build the next generation of transformational, inclusive thought leaders.",
+      "Throughout Megan’s career, she has observed firsthand the hardships of conflicting leadership approaches, as well as the rewards of clarity and collaboration in strategic direction setting. As a former senior Director at an industry-leading global consulting firm, Megan has the practical skills, insights, and exposure to world-class leaders and industry leading businesses. This enables her to be highly valuable in guiding seasoned executives to navigate sensitive environments and issues, while delivering critical results.",
+      "After serving hundreds of individuals throughout the decades, Megan has learned the value of being assertive and compassionate in her approach to coaching, consulting, and facilitating. This versatility is the hallmark of her success, as she supports leaders and organizations in transforming their communications and culture to reach their next level of success.",
+      "Megan earned her bachelor's in psychology from Colorado College, and Leadership Coaching Certificate from Georgetown University. She also has multiple certificates in Leadership Development and Facilitation from the Center for Creative Leadership, and is certified in “Diversity, Equity & Inclusion in the Workplace” from the University of South Florida. She is a credentialed member of the International Coaching Federation (ICF), and is qualified to administer most industry assessments.",
+      "A fan of the outdoors and quick with a laugh, Megan lives with her husband and their pandemic puppy, Oki, in their empty nest in Colorado Springs."
     ]
   },
   {
@@ -118,17 +120,17 @@ window.SCL_TEAM = [
     ]
   },
   {
-    id: "jim",
-    name: "Jim Zarvos",
-    role: "Leadership Counsel",
-    photo: "JimZarvos.jpg",
-    photoWidth: 444,
-    photoHeight: 419,
+    id: "toni",
+    name: "Toni Cortese",
+    role: "Consultant",
+    photo: "ToniCortese.jpg",
+    photoWidth: 358,
+    photoHeight: 396,
     bio: [
-      "Jim Zarvos is a senior consultant specializing in executive coaching and shaping high performance teams. Jim has an extensive background in dramatically improving people's ability to lead effectively, communicate, coach, and produce unprecedented results.",
-      "Jim has a keen ability to understand complex business issues, interpersonal dynamics, and underlying drivers in decision making — guiding leaders to be more impactful in their management of these issues and decisions. Jim uses a rigorous approach to help leaders challenge their own current thinking and biases to create exceptional results.",
-      "His work has evoked personal and organizational breakthroughs with both established and emerging companies such as AlixPartners, Citigroup, Ubisoft, JP Morgan Chase &amp; Co, Careerbuilder.com, American Express, Eli Lilly, and Southwest Airlines. He is currently involved in consulting and training projects across North America, Europe, and Asia.",
-      "Jim is featured in the movie <em>The Absolute Answer to Everything</em> and has written <em>The Absolutes of Leadership</em>. When he isn't writing or facilitating, he enjoys spending time with his four children and his wife, Nora."
+      "Toni Cortese is a seasoned senior leadership and communications consultant who is passionate about developing leaders and teams to achieve their professional goals. She guides leaders to greater success by increasing employee engagement, improving processes and culture, as well as impacting the bottom line.",
+      "Prior to becoming a coach, Toni led global technology teams during her 25-year tenure in investment banking. During this time, Toni co-founded and led a highly successful employee engagement program that delivered a novel approach to driving tangible firm-wide cultural change. She also ran a training company whose clients included a number of Fortune 500 companies. These experiences provide her with a keen ability to provide practical solutions in navigating complex issues and interpersonal dynamics.",
+      "Toni is well regarded for her work in diversity and employee engagement. She received a number of awards including Woman of the Year Award and the honor of ringing the opening and closing bells at the NYSE and NASDAQ. Toni has also partnered with the YWCA for over 17 years and was inducted into the YWCA\u2019s Academy of Women Leaders for coaching, training, and mentoring battered women of all ages.",
+      "She also holds several certifications, including: Hogan Leadership Assessment, Certified Professional Co-Active Coach (CPCC), Professional Certified Coach (PCC) by the International Coach Federation (ICF), and The Leadership Circle. Toni resides in the NYC-metro area with her family."
     ]
   },
   {
@@ -145,32 +147,30 @@ window.SCL_TEAM = [
     ]
   },
   {
-    id: "megan",
-    name: "Megan Broker",
+    id: "hunter",
+    name: "Hunter Torres",
     role: "Consultant",
-    photo: "MeganBroker.jpg",
-    photoWidth: 380,
-    photoHeight: 475,
+    photo: "HunterTorres.jpg",
+    photoWidth: 1096,
+    photoHeight: 954,
     bio: [
-      "Megan Broker is a seasoned management consultant, executive coach, and organizational facilitator. She expands the potential for high performing individuals and teams by leveraging her experiences in leadership, executive development program design, and delivery expertise. Megan has a keen ability to actively listen, align to organizational goals, consider diverse perspectives, and establish a framework for sustainable outcomes. Her vision is to build the next generation of transformational, inclusive thought leaders.",
-      "Throughout Megan’s career, she has observed firsthand the hardships of conflicting leadership approaches, as well as the rewards of clarity and collaboration in strategic direction setting. As a former senior Director at an industry-leading global consulting firm, Megan has the practical skills, insights, and exposure to world-class leaders and industry leading businesses. This enables her to be highly valuable in guiding seasoned executives to navigate sensitive environments and issues, while delivering critical results.",
-      "After serving hundreds of individuals throughout the decades, Megan has learned the value of being assertive and compassionate in her approach to coaching, consulting, and facilitating. This versatility is the hallmark of her success, as she supports leaders and organizations in transforming their communications and culture to reach their next level of success.",
-      "Megan earned her bachelor's in psychology from Colorado College, and Leadership Coaching Certificate from Georgetown University. She also has multiple certificates in Leadership Development and Facilitation from the Center for Creative Leadership, and is certified in “Diversity, Equity & Inclusion in the Workplace” from the University of South Florida. She is a credentialed member of the International Coaching Federation (ICF), and is qualified to administer most industry assessments.",
-      "A fan of the outdoors and quick with a laugh, Megan lives with her husband and their pandemic puppy, Oki, in their empty nest in Colorado Springs."
+      "Hunter Torres is a business communication strategist, executive coach, and leadership development expert who has spent more than two decades helping senior leaders excel. She brings deep experience and rigor to helping corporate and nonprofit executives communicate with confidence, clarity, and influence; build a strong personal brand; lead transformational change; win more business; and develop emerging talent.",
+      "Hunter provides communication strategy and hands-on counsel for some of the highest-stakes situations leaders face: high-value pitches and road shows, major organizational addresses, complex change initiatives, critical negotiations, and career transitions. Her clients span financial services, professional services, biotech, fintech, healthcare, human services, and beyond.",
+      "Hunter attended Northwestern University\u2019s Master of Science in Communication program and studied nonprofit management through Northwestern\u2019s Kellogg School and The Allstate Foundation. She is a published author of creative nonfiction and a committed civic leader. Her past roles include service on the auxiliary board of Northwestern Memorial Hospital in Chicago and the board of the International Institute of St. Louis, and as co-chair of the Episcopal Diocese of Michigan\u2019s Commission on Ministry. She now leads a community partnership initiative for the Diocese and is a member of Leadership Oakland Class XXXVII. Hunter lives in Metro Detroit."
     ]
   },
   {
-    id: "toni",
-    name: "Toni Cortese",
-    role: "Consultant",
-    photo: "ToniCortese.jpg",
-    photoWidth: 358,
-    photoHeight: 396,
+    id: "jim",
+    name: "Jim Zarvos",
+    role: "Leadership Counsel",
+    photo: "JimZarvos.jpg",
+    photoWidth: 304,
+    photoHeight: 380,
     bio: [
-      "Toni Cortese is a seasoned senior leadership and communications consultant who is passionate about developing leaders and teams to achieve their professional goals. She guides leaders to greater success by increasing employee engagement, improving processes and culture, as well as impacting the bottom line.",
-      "Prior to becoming a coach, Toni led global technology teams during her 25-year tenure in investment banking. During this time, Toni co-founded and led a highly successful employee engagement program that delivered a novel approach to driving tangible firm-wide cultural change. She also ran a training company whose clients included a number of Fortune 500 companies. These experiences provide her with a keen ability to provide practical solutions in navigating complex issues and interpersonal dynamics.",
-      "Toni is well regarded for her work in diversity and employee engagement. She received a number of awards including Woman of the Year Award and the honor of ringing the opening and closing bells at the NYSE and NASDAQ. Toni has also partnered with the YWCA for over 17 years and was inducted into the YWCA\u2019s Academy of Women Leaders for coaching, training, and mentoring battered women of all ages.",
-      "She also holds several certifications, including: Hogan Leadership Assessment, Certified Professional Co-Active Coach (CPCC), Professional Certified Coach (PCC) by the International Coach Federation (ICF), and The Leadership Circle. Toni resides in the NYC-metro area with her family."
+      "Jim Zarvos is a senior consultant specializing in executive coaching and shaping high performance teams. Jim has an extensive background in dramatically improving people's ability to lead effectively, communicate, coach, and produce unprecedented results.",
+      "Jim has a keen ability to understand complex business issues, interpersonal dynamics, and underlying drivers in decision making — guiding leaders to be more impactful in their management of these issues and decisions. Jim uses a rigorous approach to help leaders challenge their own current thinking and biases to create exceptional results.",
+      "His work has evoked personal and organizational breakthroughs with both established and emerging companies such as AlixPartners, Citigroup, Ubisoft, JP Morgan Chase &amp; Co, Careerbuilder.com, American Express, Eli Lilly, and Southwest Airlines. He is currently involved in consulting and training projects across North America, Europe, and Asia.",
+      "Jim is featured in the movie <em>The Absolute Answer to Everything</em> and has written <em>The Absolutes of Leadership</em>. When he isn't writing or facilitating, he enjoys spending time with his four children and his wife, Nora."
     ]
   }
 ];
